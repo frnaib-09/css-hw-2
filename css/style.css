@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black
+}
+
+nav {
+    padding: 15px;
+    border-bottom: 1px solid white;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: "Saira", sans-serif;
+    font-size: 20px;
+    border-bottom: 2px solid transparent;
+}
+
+nav li:hover > a {
+    color: white;
+    border-color: white;
+    font-weight: 500;
+    transition: 0.4s;
+}
+
+nav .submenu {
+    position: absolute;
+    display: block;
+    background-color: black;
+    min-width: 200px ;
+    padding: 10px 8px;
+    margin-top: 30px;
+    border-left: 2px solid white;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+nav li:hover > .submenu {
+    opacity: 1;
+    visibility: visible;
+    margin-top: 16px;
+    transition: 0.3s;
+}
+
+nav li .submenu li a {
+    display: inline-block;
+    padding: 5px 0px;
+    border-bottom: 1px solid transparent;
+} 
+
+nav li .submenu li:hover > a {
+    padding: 8px 12px;
+}
+
+nav .submenu .submenu {
+    position: absolute;
+    right: 100%;
+    top: 0px;
+    border-top: 2px solid white;
+    border-left: none;
+}
+
+nav .submenu .submenu {
+    margin-left: 16px;
+} 
+
+nav .submenu li:hover > .submenu {
+    margin-left: 8px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 850px;
+    padding: 2px 7px;
+}
+
+div {
+    text-align: center;
+    color: white;
+    font-family: "Saira", sans-serif;
+    font-size: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-family: "Saira", sans-serif;
+    font-size: 50px;
+    margin-top: 50px;
+}
+
+div .home-content p {
+    text-align: center;
+    color: white;
+    font-family: "Saira", sans-serif;
+    font-size: 20px;
+    margin: 20px 200px;
+}
+
+div .home-image img {
+    width: 400px;
+    margin-top: 30px;
+}
+
+div .home-banner {
+    display: inline-block;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+a .btn {
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-family: "Saira", sans-serif;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+nav .style ul li a {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-bottom: 2px solid transparent;
+}
+
+nav .style li:hover > a {
+    border-bottom: 2px solid white;
+    color: white;
+    /* border-color: white; */
+    font-weight: 500;
+    transition: 0.4s;
+}
